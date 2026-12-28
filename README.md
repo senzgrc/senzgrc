@@ -18,6 +18,12 @@ Here are some ideas to get you started:
 
 Curious by nature, builder by choice. I enjoy working where business problems meet technology, exploring how AI, automation and engineering can reshape cybersecurity and turn opportunities into practical solutions. Driven by curiosity, experimentation and a passion for making things work.
 
+--- 
+
+**Conseiller principal en cybersécurité – Services financiers | Parcours autodidacte en ingénierie IA (FDE) | Développement d’agents IA, automatisation du GRC et partage d’outils open source, d’articles techniques et de tutoriels bilingues (FR/EN).**
+
+Curieux de nature, bâtir par choix. J'aime évoluer à la croisée des enjeux d'affaires et de la technologie, explorer comment l'IA, l'automatisation et l'ingénierie peuvent transformer la cybersécurité et contribuer à résoudre des problèmes concrets. Animé par la curiosité, l'expérimentation et le plaisir de transformer les idées en solutions fonctionnelles.
+
 ## 🌍 About Me
 
 <details>
