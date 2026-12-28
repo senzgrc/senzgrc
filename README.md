@@ -201,6 +201,4 @@ My technical interests span software development, AI engineering, cloud infrastr
 
 <p align="center">
   <b>Building in public · Learning continuously · Sharing knowledge</b>
-  <br/>
-  🇫🇷 Français · 🇬🇧 English
 </p>
