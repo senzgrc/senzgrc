@@ -79,6 +79,9 @@ Ce GitHub me permet de documenter cette évolution à travers des projets open s
 
 ## 🚀 Open Source & Project Highlights
 
+<details>
+<summary>OPEN SOURCE CONTRIBUTIONS</summary>
+  
 ### 🖥️ [BISO Terminal](https://bisoterminal.pages.dev/)
 **A threat intelligence workstation built for Business Information Security Officers.**
 
@@ -135,8 +138,11 @@ J'utilise également GitHub pour documenter et partager mes réalisations pratiq
 - Tutoriels pratiques, prototypes et expérimentations en ingénierie.
 
 </details>
+</details>
 
 ---
+<details>
+<summary>VENTURES AND PROJECTS</summary>
 
 ## 🏢 Ventures
 
@@ -172,6 +178,7 @@ Notre approche combine :
 Nous souhaitons faire évoluer la façon dont les PME abordent la cybersécurité : au-delà des évaluations et de la documentation, vers une sécurité qui est conçue, implantée, opérationnalisée et améliorée en continu, afin de rendre la cybersécurité plus accessible et concrète pour les entreprises québécoises.
 
 </details>
+</details>
 
 ## 🛠️ Technology & Tools
 
@@ -179,7 +186,7 @@ My technical interests span software development, AI engineering, cloud infrastr
 
 **Languages & Development**
 
-`Python` · `TypeScript` · `JavaScript` · `SQL` · `Node.js`
+`Python` · `TypeScript` · `JavaScript` · `SQL` · `Node.js` · `Powershell`
 
 **AI & Agentic Engineering**
 
@@ -187,11 +194,11 @@ My technical interests span software development, AI engineering, cloud infrastr
 
 **Cloud & Platform Engineering**
 
-`Azure` · `Docker` · `PostgreSQL` · `Terraform` · `GitHub Actions` · `CI/CD` · `Infrastructure as Code`
+`Azure` · `Docker` · `PostgreSQL` · `Terraform` · `GitHub Actions` · `CI/CD` · `Infrastructure as Code`· `Policy as Code`
 
 **Cybersecurity & Security Engineering**
 
-`DevSecOps` · `Endpoint Security` · `Vulnerability Management` · `Security Architecture` · `Identity & Access Management`
+`DevSecOps` · `Endpoint Security` · `Vulnerability Management` · `Security Architecture` · `Identity Security`
 
 **Governance, Risk & Compliance**
 
