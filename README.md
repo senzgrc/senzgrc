@@ -14,113 +14,188 @@ Here are some ideas to get you started:
 -->
 # 👋 Hey, I'm Senad (Sen)!
 
-**Principal Cybersecurity Advisor in banking/finance | Self-directed FDE journey | Building AI agents, automating GRC & sharing open-source tools, writeups and bilingual tutorials.**
+**Principal Cybersecurity Advisor in Banking & Finance | Self-directed FDE journey | Building AI agents, automating GRC & sharing open-source tools, writeups and bilingual(FR/EN) tutorials.**
 
-I work at the intersection of cybersecurity, business and technology.
+Curious by nature, builder by choice. I enjoy working where business problems meet technology, exploring how AI, automation and engineering can reshape cybersecurity and turn opportunities into practical solutions. Driven by curiosity, experimentation and a passion for making things work.
 
-I'm passionate about turning real-world problems into practical solutions through AI, automation and engineering. I use this space to build, experiment, document and share what I learn along the way.
+## 🌍 About Me
 
-**[🇫🇷 Français](#français) · [🇬🇧 English](#english)**
+<details>
+<summary>🇬🇧 English</summary>
+
+<br>I work at the intersection of cybersecurity, business and technology.
+
+My background combines business technology management, cybersecurity, governance and hands-on experience in enterprise environments.
+
+I'm not following a traditional software engineering path. Instead, I'm building my engineering capabilities through continuous learning, experimentation and practical projects.
+
+I'm particularly interested in **Forward Deployed Engineering (FDE)**: understanding complex business problems, working close to the people experiencing them, and building the technical solutions that make a measurable difference.
+
+### What I'm exploring and building
+
+- **AI Agents & Agentic Engineering** — Building intelligent workflows, agents and AI-powered applications.
+- **Cybersecurity & GRC Engineering** — Turning security requirements into automated, operational capabilities.
+- **DevSecOps & Platform Engineering** — Exploring secure development, automation and scalable platforms.
+- **Security Engineering** — Applying engineering principles to practical cybersecurity challenges.
+- **CTFs & Security Labs** — Learning by experimenting, breaking things and understanding how they work.
+
+### Building, documenting and sharing
+
+I believe in learning by building and sharing knowledge along the way.
+
+This GitHub is where I document that journey through open-source projects, technical writeups, bilingual tutorials, engineering experiments and lessons learned.
+
+</details>
+
+<details>
+<summary>🇫🇷 Français</summary>
+
+<br>Je travaille à l'intersection de la cybersécurité, des affaires et de la technologie.
+
+Mon parcours combine la gestion des technologies d'affaires, la cybersécurité, la gouvernance et l'expérience terrain en environnement d'entreprise.
+
+Je ne suis pas issu d'un parcours traditionnel en génie logiciel. Je développe plutôt mes compétences en ingénierie par l'apprentissage continu, l'expérimentation et la réalisation de projets concrets.
+
+Je m'intéresse particulièrement au **Forward Deployed Engineering (FDE)** : comprendre les enjeux réels d'une organisation, collaborer avec les équipes concernées et concevoir des solutions techniques qui répondent directement à leurs besoins.
+
+### Ce que j'explore et construis
+
+- **AI Agents & Agentic Engineering** — Développer des agents intelligents, des flux de travail automatisés et des applications propulsées par l'IA.
+- **Cybersecurity & GRC Engineering** — Transformer les exigences de sécurité en capacités opérationnelles et automatisées.
+- **DevSecOps & Platform Engineering** — Explorer le développement sécurisé, l'automatisation et les plateformes évolutives.
+- **Security Engineering** — Appliquer les principes d'ingénierie à des enjeux concrets de cybersécurité.
+- **CTFs & Security Labs** — Apprendre par l'expérimentation, tester et comprendre le fonctionnement des technologies.
+
+### Construire, documenter et partager
+
+Je crois à l'apprentissage par la pratique et au partage des connaissances.
+
+Ce GitHub me permet de documenter cette évolution à travers des projets open source, des writeups techniques, des tutoriels bilingues, des expérimentations et des apprentissages tirés de projets concrets.
+
+</details>
+
 
 ---
 
-<a id="français"></a>
+## 🚀 Open Source & Project Highlights
 
-# 🇫🇷 Salut, moi c'est Senad (Sen)!
+### 🖥️ [BISO Terminal](https://bisoterminal.pages.dev/)
+**A threat intelligence workstation built for Business Information Security Officers.**
 
-Je travaille à la croisée de la **cybersécurité, des affaires et de la technologie.**
+BISO Terminal is a personal project inspired by the Bloomberg Terminal experience, designed to bring cybersecurity intelligence closer to business decision-making.
 
-Mon objectif est de transformer des enjeux réels en solutions concrètes grâce à l'intelligence artificielle, l'automatisation et l'ingénierie.
+The goal is to help security professionals connect emerging threats, vulnerabilities and regulatory developments to business risks and operational priorities.
 
-Je viens d'un parcours en gestion et en cybersécurité plutôt que d'une formation traditionnelle en génie logiciel. Par curiosité et par volonté de mieux comprendre ce qui se passe sous le capot, j'ai progressivement développé mes compétences techniques de façon autodidacte, principalement en construisant des projets et en expérimentant.
+- Cyber threat intelligence and monitoring.
+- Vulnerability insights and security analytics.
+- Business-oriented risk context.
+- Regulatory awareness and monitoring.
+- AI-powered workflows and security automation.
+- A self-hosted approach with extensibility in mind.
 
-Aujourd'hui, je poursuis ce cheminement vers le **Forward Deployed Engineering (FDE)** : comprendre les problèmes, concevoir des solutions et les mettre en œuvre dans des contextes concrets.
+<details>
+<summary>🇫🇷 Français — BISO Terminal</summary>
 
-## 🔍 Ce que j'explore et construis
+**Un environnement de veille et de renseignement sur les cybermenaces conçu pour les responsables de la sécurité de l'information (BISO).**
 
-- 🤖 **AI Agents & Agentic Engineering** — Agents IA, architectures multi-agents, MCP, RAG, intégrations et automatisation intelligente.
-- 🛡️ **Cybersecurity & GRC Engineering** — Gouvernance, gestion des risques, conformité, automatisation des contrôles et cyberhygiène.
-- ⚙️ **DevSecOps & Platform Engineering** — Automatisation, API, infrastructure as code, pipelines sécurisés et intégration continue.
-- 🔐 **Security Engineering** — Gestion des vulnérabilités, durcissement, gestion de configuration et automatisation des opérations de sécurité.
-- 🧪 **CTFs & Security Labs** — Exercices pratiques, challenges, laboratoires, investigations et documentation de mes apprentissages.
+BISO Terminal est un projet personnel inspiré de l'expérience du Bloomberg Terminal, qui vise à rapprocher le renseignement en cybersécurité de la prise de décision d'affaires.
 
-## 🚀 Ce que je construis
+L'objectif est d'aider les professionnels de la sécurité à établir des liens entre les menaces émergentes, les vulnérabilités et les évolutions réglementaires, afin de mieux comprendre leurs impacts sur les risques d'affaires et les priorités opérationnelles.
 
-**AltiSek** — Une initiative en cybersécurité et en ingénierie GRC qui vise à rendre la sécurité plus accessible et concrète grâce à l'automatisation, l'IA et l'ingénierie.
+- Renseignement sur les cybermenaces et veille stratégique.
+- Analyse des vulnérabilités et indicateurs de sécurité.
+- Mise en contexte des risques selon les enjeux d'affaires.
+- Veille réglementaire et suivi des évolutions du secteur.
+- Flux de travail propulsés par l'IA et automatisation de la sécurité.
+- Architecture autohébergée conçue pour évoluer et s'adapter à différents besoins.
 
-Je développe également des prototypes, des outils réutilisables et des expérimentations autour des agents IA, de la cybersécurité et de l'automatisation.
+</details>
 
-## 📚 Construire, documenter et partager
+🔗 **[BISO TERMINAL](https://bisoterminal.pages.dev/)**
 
-GitHub est pour moi bien plus qu'un portfolio de projets.
+### 🔬 Other Projects & Experiments
 
-C'est un espace pour documenter mon parcours technique, partager mes découvertes et rendre mes apprentissages utiles à d'autres.
+I also use GitHub to document and share hands-on work across:
 
-Tu y trouveras notamment :
+- AI agents and agentic engineering.
+- Cybersecurity automation and GRC engineering.
+- DevSecOps and platform engineering.
+- Security labs, CTFs and technical writeups.
+- Practical tutorials, prototypes and engineering experiments.
 
-- **Projets open source** — Outils, scripts, automatisations et implémentations pratiques.
-- **CTF Writeups** — Démarches, solutions, réflexions et apprentissages tirés de challenges.
-- **Tutoriels techniques** — Guides pratiques, intégrations et explications étape par étape.
-- **Notes d'ingénierie** — Architecture, expérimentations, documentation et retours d'expérience.
-- **AI & Cybersecurity Labs** — Prototypes et explorations autour des technologies émergentes.
+<details>
+<summary>🇫🇷 Français — Projets et expérimentations</summary>
 
-Je ne prétends pas tout maîtriser. Je crois plutôt à l'apprentissage continu, à l'expérimentation et au partage de connaissances.
+J'utilise également GitHub pour documenter et partager mes réalisations pratiques dans différents domaines :
 
-**Construire. Expérimenter. Documenter. Partager. Recommencer.**
+- Agents IA et ingénierie des systèmes agentiques.
+- Automatisation de la cybersécurité et ingénierie GRC.
+- DevSecOps et ingénierie de plateformes.
+- Laboratoires de cybersécurité, CTF et writeups techniques.
+- Tutoriels pratiques, prototypes et expérimentations en ingénierie.
 
-## 🧰 Technologies & outils
-
-`Python` · `TypeScript` · `JavaScript` · `PostgreSQL` · `Docker` · `Git` · `GitHub Actions` · `MCP` · `LLMs` · `RAG` · `REST APIs` · `Terraform` · `Azure`
+</details>
 
 ---
 
-<a id="english"></a>
+## 🏢 Ventures
 
-# 🇬🇧 Hey, I'm Senad (Sen)!
+### AltiSek
+**Security and GRC, engineered around your business.**
 
-I work at the intersection of **cybersecurity, business and technology.**
+I'm co-founding AltiSek, alongside two partners. We're building a Québec-based cybersecurity and GRC engineering company focused on helping small and medium-sized businesses (SMBs) turn security requirements into practical, sustainable capabilities.
 
-My goal is to turn real-world challenges into practical solutions through AI, automation and engineering.
+Our approach combines:
+- Strategic cybersecurity advisory.
+- Security engineering and implementation.
+- GRC automation and operationalization.
+- AI-powered workflows and intelligent tooling.
+- Continuous security improvement aligned with business objectives.
 
-I come from a business and cybersecurity background rather than a traditional software engineering education. Driven by curiosity and a desire to understand how things work under the hood, I've progressively developed my technical skills through self-directed learning, hands-on experimentation and building projects.
+We're building toward a model where cybersecurity isn't just assessed and documented — it's engineered, operationalized and continuously improved, making effective security more accessible and actionable for Québec businesses.
 
-I'm currently pursuing that journey toward **Forward Deployed Engineering (FDE)**: understanding problems, designing solutions and putting them into practice in real-world environments.
+<details>
+<summary>🇫🇷 Français — AltiSek</summary>
 
-## 🔍 What I explore and build
+**La cybersécurité et le GRC, conçus autour de votre réalité d'affaires.**
 
-- 🤖 **AI Agents & Agentic Engineering** — AI agents, multi-agent architectures, MCP, RAG, integrations and intelligent automation.
-- 🛡️ **Cybersecurity & GRC Engineering** — Governance, risk management, compliance, control automation and security hygiene.
-- ⚙️ **DevSecOps & Platform Engineering** — Automation, APIs, infrastructure as code, secure pipelines and continuous integration.
-- 🔐 **Security Engineering** — Vulnerability management, hardening, configuration management and security operations automation.
-- 🧪 **CTFs & Security Labs** — Hands-on challenges, labs, investigations, technical exercises and documented learnings.
+Je cofonde **AltiSek** avec deux associés. Nous développons une entreprise québécoise spécialisée en cybersécurité et en ingénierie GRC, qui accompagne les petites et moyennes entreprises (PME) dans la transformation de leurs exigences de sécurité en capacités concrètes et durables.
 
-## 🚀 What I'm building
+Notre approche combine :
 
-**AltiSek** — A cybersecurity and GRC engineering initiative focused on making security more accessible and actionable through automation, AI and engineering.
+- Conseil stratégique en cybersécurité.
+- Ingénierie et mise en œuvre de solutions de sécurité.
+- Automatisation et opérationnalisation des processus GRC.
+- Flux de travail propulsés par l'IA et outils intelligents.
+- Amélioration continue de la posture de sécurité, alignée sur les objectifs d'affaires.
 
-I'm also building prototypes, reusable tools and experiments around AI agents, cybersecurity and automation.
+Nous souhaitons faire évoluer la façon dont les PME abordent la cybersécurité : au-delà des évaluations et de la documentation, vers une sécurité qui est conçue, implantée, opérationnalisée et améliorée en continu, afin de rendre la cybersécurité plus accessible et concrète pour les entreprises québécoises.
 
-## 📚 Building, documenting and sharing
+</details>
 
-GitHub is more than a portfolio of projects to me.
+## 🛠️ Technology & Tools
 
-It's a space to document my technical journey, share discoveries and make what I learn useful to others.
+My technical interests span software development, AI engineering, cloud infrastructure and cybersecurity.
 
-Here's what you'll find:
+**Languages & Development**
 
-- **Open-source projects** — Tools, scripts, automation and practical implementations.
-- **CTF Writeups** — Approaches, solutions, technical breakdowns and lessons learned from challenges.
-- **Technical Tutorials** — Practical guides, integrations and step-by-step explanations.
-- **Engineering Notes** — Architecture, experiments, documentation and lessons from building.
-- **AI & Cybersecurity Labs** — Prototypes and explorations of emerging technologies.
+`Python` · `TypeScript` · `JavaScript` · `SQL` · `Node.js`
 
-I don't claim to know everything. I believe in continuous learning, experimentation and sharing knowledge along the way.
+**AI & Agentic Engineering**
 
-**Build. Experiment. Document. Share. Repeat.**
+`LLMs` · `AI Agents` · `MCP` · `RAG` · `Prompt Engineering` · `API Integration` · `Workflow Automation`
 
-## 🧰 Technologies & tools
+**Cloud & Platform Engineering**
 
-`Python` · `TypeScript` · `JavaScript` · `PostgreSQL` · `Docker` · `Git` · `GitHub Actions` · `MCP` · `LLMs` · `RAG` · `REST APIs` · `Terraform` · `Azure`
+`Azure` · `Docker` · `PostgreSQL` · `Terraform` · `GitHub Actions` · `CI/CD` · `Infrastructure as Code`
+
+**Cybersecurity & Security Engineering**
+
+`DevSecOps` · `Endpoint Security` · `Vulnerability Management` · `Security Architecture` · `Identity & Access Management`
+
+**Governance, Risk & Compliance**
+
+`Cyber Risk Management` · `GRC Engineering` · `Regulatory Compliance` · `Security Governance` · `Third-Party Risk Management`
 
 ---
 
